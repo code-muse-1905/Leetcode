@@ -309,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/code-muse-1905/Leetcode/tree/master/0207-course-schedule) |
 | [0257-binary-tree-paths](https://github.com/code-muse-1905/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0547-number-of-provinces](https://github.com/code-muse-1905/Leetcode/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/code-muse-1905/Leetcode/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/code-muse-1905/Leetcode/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/code-muse-1905/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/code-muse-1905/Leetcode/tree/master/1254-number-of-closed-islands) |
@@ -375,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/code-muse-1905/Leetcode/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/code-muse-1905/Leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/code-muse-1905/Leetcode/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/code-muse-1905/Leetcode/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/code-muse-1905/Leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/code-muse-1905/Leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/code-muse-1905/Leetcode/tree/master/1020-number-of-enclaves) |
@@ -385,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/code-muse-1905/Leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/code-muse-1905/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/code-muse-1905/Leetcode/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/code-muse-1905/Leetcode/tree/master/0684-redundant-connection) |
 | [1020-number-of-enclaves](https://github.com/code-muse-1905/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/code-muse-1905/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/code-muse-1905/Leetcode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -439,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/code-muse-1905/Leetcode/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/code-muse-1905/Leetcode/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/code-muse-1905/Leetcode/tree/master/0684-redundant-connection) |
 ## Binary Indexed Tree
 |  |
 | ------- |
