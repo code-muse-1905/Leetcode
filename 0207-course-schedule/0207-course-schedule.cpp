@@ -1,32 +1,42 @@
+#include <bits/stdc++.h>
+using namespace std;
+
 class Solution {
 public:
-     bool dfs(int node, vector<vector<int>>& adj,vector<int>& v, vector<int>& p){
-        v[node]=1,p[node]=1;
-         for (auto i:adj[node]) {
-            if (!v[i]) {
-            if (dfs(i,adj,v,p))
-            return true;
-            }
-            else if (p[i]) {
-            return true;
-            }
-        }
-        p[node] = 0;
-        return false;
-     }
-    bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
-        vector<vector<int>>adj(numCourses);
-        for(auto i:prerequisites){
-            int a=i[0],b=i[1];
-            adj[b].push_back(a);
-            }
-            vector<int> v(numCourses, 0);
-            vector<int> p(numCourses, 0);
-            for(int i=0;i<numCourses;i++){
-                if(!v[i]){
-                    if(dfs(i,adj,v,p)) return false;
+bool dfs(vector<vector<int>>& adj, vector<int>& arr, int i) {
+        arr[i] = 1;
+        for (auto j : adj[i]) {
+            if (arr[j] == 0) {
+                if (dfs(adj, arr, j)) {
+                    return true;
                 }
             }
-            return true;
+            else if (arr[j] == 1) {
+                return true;
+            }
+        }
+        arr[i] = 2;
+        return false;
+    }
+    bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
+        vector<vector<int>> adj(numCourses);
+        for (auto i : prerequisites) {
+            int a = i[0];
+            int b = i[1];
+
+            adj[b].push_back(a);
+        }
+
+        vector<int> arr(numCourses, 0);
+
+        for (int i = 0; i < numCourses; i++) {
+            if (arr[i] == 0) {
+                if (dfs(adj, arr, i)) {
+                    return false;
+                }
+            }
+        }
+
+        return true;
     }
 };
